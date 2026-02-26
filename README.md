@@ -2,8 +2,13 @@
 
 Data Mining Project
 
-Dataset: Kaggle
-Model: Machine Learning
+📁 Dataset
+
+Dataset source: Kaggle
+
+File:
+Heart_Disease_Prediction.csv
+
 Steps:
 - Data Cleaning
 - Exploratory Data Analysis
